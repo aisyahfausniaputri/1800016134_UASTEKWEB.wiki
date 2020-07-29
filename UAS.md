@@ -84,6 +84,14 @@ BAGIAN INTEGRASI ANGULAR DAN CI
 
 .Koneksikan Ke Rest Api 2. Membuat service api ng g service api 3.coding service api.ts agar connect
 
+![image](https://user-images.githubusercontent.com/62318719/88775054-155d5280-d139-11ea-8717-48dcf5009a5b.png)
+
+
+BAGIAN MELAKUKAN CRUD
+
+Bagian Login Tampilan
+
+
 
 
 

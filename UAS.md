@@ -106,6 +106,13 @@ Tampilan Home
 
 Menambahkan Data Tampilan
 
+![image](https://user-images.githubusercontent.com/62318719/88776449-d203e380-d13a-11ea-86e2-f80a6eee4883.png)
+
+Mengisi Data tsb
+
+
+
+
 
 
 

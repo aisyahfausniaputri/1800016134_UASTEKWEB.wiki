@@ -76,6 +76,13 @@ Buka File Database.php sesuaikan dengan nama database
 coding fungsi api agar koneksi ke database
 
 
+![image](https://user-images.githubusercontent.com/62318719/88774835-c9121280-d138-11ea-90e2-659b71177d2c.png)
+
+
+BAGIAN INTEGRASI ANGULAR DAN CI
+
+
+.Koneksikan Ke Rest Api 2. Membuat service api ng g service api 3.coding service api.ts agar connect
 
 
 

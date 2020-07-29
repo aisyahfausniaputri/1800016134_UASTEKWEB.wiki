@@ -11,6 +11,9 @@ Selanjutnya, material : ng add @angular/material 4.AppModule.ts
 ![image](https://user-images.githubusercontent.com/62318719/88746014-4a997e80-d100-11ea-9666-5226961cb46a.png)
 
 
+Coodingan saya di AppComponent.html ( MENGATUR ROUTER)
+
+
 
 
 

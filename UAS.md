@@ -64,8 +64,10 @@ BAGIAN BACK END CODEIGNITER
 
  Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api 2 Buat Database localhost/phpmyadmin Tampilan Database
 
+![image](https://user-images.githubusercontent.com/62318719/88774400-3f624500-d138-11ea-9fff-a03ac3220650.png)
 
 
+Buka File Database.php sesuaikan dengan nama database
 
 
 

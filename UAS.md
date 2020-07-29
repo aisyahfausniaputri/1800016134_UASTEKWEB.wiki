@@ -126,6 +126,10 @@ Edit Data Pesanan
 
 Hasilnya
 
+![image](https://user-images.githubusercontent.com/62318719/88778011-c87b7b00-d13c-11ea-963e-07fa5f6e83c3.png)
+
+Menghapus data pesanan
+
 
 
 

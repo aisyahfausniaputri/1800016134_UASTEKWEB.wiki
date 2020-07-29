@@ -50,6 +50,10 @@ Coding Hapus Data
 
 ![image](https://user-images.githubusercontent.com/62318719/88747610-01e3c480-d104-11ea-9be2-a17f4d955b71.png)
 
+![image](https://user-images.githubusercontent.com/62318719/88747752-4d966e00-d104-11ea-80f8-f116febe76d6.png)
+
+
+Coding Home ( Ini adalah inti dari coding halaman yang memuat CRUD)
 
 
 

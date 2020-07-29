@@ -34,6 +34,11 @@ Ini adalah tampilan Login saya
 ![image](https://user-images.githubusercontent.com/62318719/88746832-4ff7c880-d102-11ea-820c-5465add5ef96.png)
 
 
+ini adalah coodingan saya di tambah  component html
+
+
+![image](https://user-images.githubusercontent.com/62318719/88746999-ba106d80-d102-11ea-81d0-f642e0b8297b.png)
+
 
 
 

@@ -130,7 +130,10 @@ Hasilnya
 
 Menghapus data pesanan
 
+![image](https://user-images.githubusercontent.com/62318719/88778211-13958e00-d13d-11ea-8b14-46d5583041c8.png)
 
+
+Hasilnya
 
 
 

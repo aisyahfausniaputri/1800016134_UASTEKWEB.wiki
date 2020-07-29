@@ -31,6 +31,8 @@ Coodingan saya di AppComponent.html ( MENGATUR ROUTER)
 Ini adalah tampilan Login saya 
 
 
+![image](https://user-images.githubusercontent.com/62318719/88746832-4ff7c880-d102-11ea-820c-5465add5ef96.png)
+
 
 
 

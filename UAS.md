@@ -111,6 +111,14 @@ Menambahkan Data Tampilan
 Mengisi Data tsb
 
 
+![image](https://user-images.githubusercontent.com/62318719/88776607-0e374400-d13b-11ea-968f-27a612e56e57.png)
+
+
+Hasilnya
+
+
+
+
 
 
 

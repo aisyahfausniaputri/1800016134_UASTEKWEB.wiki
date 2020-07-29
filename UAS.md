@@ -70,6 +70,13 @@ BAGIAN BACK END CODEIGNITER
 Buka File Database.php sesuaikan dengan nama database
 
 
+![image](https://user-images.githubusercontent.com/62318719/88774638-8b14ee80-d138-11ea-8f9c-1ae796173f7c.png)
+
+
+coding fungsi api agar koneksi ke database
+
+
+
 
 
 

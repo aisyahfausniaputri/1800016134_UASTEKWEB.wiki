@@ -21,6 +21,8 @@ Coodingan saya di AppComponent.html ( MENGATUR ROUTER)
 
 ![image](https://user-images.githubusercontent.com/62318719/88746517-9a2c7a00-d101-11ea-888e-4304c4734288.png)
 
+![image](https://user-images.githubusercontent.com/62318719/88746624-d19b2680-d101-11ea-8df5-20fae73ffb46.png)
+
 
 
 

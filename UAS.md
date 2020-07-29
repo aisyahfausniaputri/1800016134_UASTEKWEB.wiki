@@ -135,6 +135,7 @@ Menghapus data pesanan
 
 Hasilnya
 
+![image](https://user-images.githubusercontent.com/62318719/88778325-3de74b80-d13d-11ea-9acf-1f3dd06d2a2f.png)
 
 
 

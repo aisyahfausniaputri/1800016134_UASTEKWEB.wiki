@@ -97,8 +97,10 @@ Bagian Login Tampilan
 
 .Isi dengan username sesuai isi coding kalau salah tidak akan masuk
 
+![image](https://user-images.githubusercontent.com/62318719/88776005-42f6cb80-d13a-11ea-8465-976d0ea70bea.png)
 
 
+Tampilan Home
 
 
 

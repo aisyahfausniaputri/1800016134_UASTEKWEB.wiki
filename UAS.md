@@ -19,6 +19,8 @@ Coodingan saya di AppComponent.html ( MENGATUR ROUTER)
  Coding pada login sekaligus pengaturan untuk routing dan CSS dan hanya bisa login sesuai nama yang ada di coding
 
 
+![image](https://user-images.githubusercontent.com/62318719/88746517-9a2c7a00-d101-11ea-888e-4304c4734288.png)
+
 
 
 

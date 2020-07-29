@@ -45,6 +45,8 @@ ini adalah coodingan saya di tambah  component html
 
 Coding Hapus Data
 
+![image](https://user-images.githubusercontent.com/62318719/88747364-7833f700-d103-11ea-8465-db100e9cd923.png)
+
 
 
 

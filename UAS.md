@@ -48,6 +48,14 @@ Coding Hapus Data
 ![image](https://user-images.githubusercontent.com/62318719/88747364-7833f700-d103-11ea-8465-db100e9cd923.png)
 
 
+![image](https://user-images.githubusercontent.com/62318719/88747610-01e3c480-d104-11ea-9be2-a17f4d955b71.png)
+
+
+
+
+
+
+
 
 
 

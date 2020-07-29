@@ -102,6 +102,10 @@ Bagian Login Tampilan
 
 Tampilan Home
 
+![image](https://user-images.githubusercontent.com/62318719/88776193-82251c80-d13a-11ea-8f87-290cd9da0358.png)
+
+Menambahkan Data Tampilan
+
 
 
 
